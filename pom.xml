@@ -82,7 +82,7 @@
         <!-- Static checks, configured like Airbase (the parent of Trino and Airlift) -->
         <dep.plugin.airstyle.version>10</dep.plugin.airstyle.version>
         <dep.plugin.checkstyle.version>3.6.0</dep.plugin.checkstyle.version>
-        <dep.checkstyle.version>14.4.0</dep.checkstyle.version>
+        <dep.checkstyle.version>14.5.0</dep.checkstyle.version>
         <dep.plugin.license.version>5.1.2</dep.plugin.license.version>
         <dep.plugin.modernizer.version>3.5.0</dep.plugin.modernizer.version>
         <dep.plugin.dependency.version>3.11.0</dep.plugin.dependency.version>
