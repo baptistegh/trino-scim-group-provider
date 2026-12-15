@@ -58,7 +58,7 @@
 
         <!-- Trino Docker image tag used by the compatibility integration tests -->
         <trino.test.version>${dep.trino.version}</trino.test.version>
-        <keycloak.test.image>quay.io/keycloak/keycloak:26.8.2</keycloak.test.image>
+        <keycloak.test.image>quay.io/keycloak/keycloak:26.8.3</keycloak.test.image>
 
         <!--
             Test-only overrides: Testcontainers 1.x (managed by older Trino versions) fails on recent Docker Engines,
