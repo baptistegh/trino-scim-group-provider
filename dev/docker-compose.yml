@@ -8,7 +8,7 @@ name: trino-scim
 
 services:
   keycloak:
-    image: quay.io/keycloak/keycloak:26.8.3
+    image: quay.io/keycloak/keycloak:26.8.4
     command: ["start-dev", "--import-realm", "--features=scim-api"]
     environment:
       KC_BOOTSTRAP_ADMIN_USERNAME: admin
